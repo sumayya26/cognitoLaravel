@@ -1,4 +1,6 @@
 # Cloud Authentication System using AWS Cognito
+This project focuses on understanding cloud-based authentication and identity management using AWS services.
+
 
 ## Description
 This project demonstrates a cloud-based authentication system using AWS Cognito for secure user identity management. The application integrates AWS Cognito with a backend service to handle user sign-up, login, and authentication workflows.
